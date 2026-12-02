@@ -24,16 +24,17 @@ My research interests include multimodal recommendation systems (RS) and persona
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One paper is accepted by AAAI 2027!
 - *2026.10*: &nbsp;🏆 Our EMNLP 2026 paper received a SAC Highlight Award!
 - *2026.08*: &nbsp;🎉 One paper is accepted by EMNLP 2026!
 - *2026.05*: &nbsp;🎉 Our survey on data augmentation for sequential recommendation has been accepted by TKDE.
 - *2026.05*: &nbsp;🎉 One paper is accepted by ICML 2026!
 - *2026.02*: &nbsp;🎉 One paper is accepted by TPAMI!
-- *2025.11*: &nbsp;🎉 One paper is accepted by AAAI 2026!
 
 <details markdown="1">
-<summary>Earlier news (14)</summary>
+<summary>Earlier news (15)</summary>
 
+- *2025.11*: &nbsp;🎉 One paper is accepted by AAAI 2026!
 - *2025.10*: &nbsp;🏆 I have just been awarded the National Scholarship!
 - *2025.05*: &nbsp;🎉 One paper is accepted by ACL 2025!
 - *2025.04*: &nbsp;🔊 We released an [Awesome-Personalized-LLMs](https://github.com/VanillaCreamer/Awesome-Personalized-LLMs) repository for personalized large language models papers.
@@ -61,6 +62,9 @@ My research interests include multimodal recommendation systems (RS) and persona
   Yizhou Dang, Enneng Yang, **Yuting Liu**, Guibing Guo†, Linying Jiang, Xingwei Wang†, Jianzhe Zhao
 
 ### Research Papers
+
+- **AAAI 2027** Growing from Errors: On-Policy Distillation over Student Rankings for Sequential Recommendation.  
+  **Yuting Liu**, Yizhou Dang, Jianzhe Zhao, Guibing Guo†
 
 - **EMNLP 2026** Text as a Universal Interface for Transferable Personalization. (**Oral, SAC Highlight Award, Top 0.3%**)([Paper](https://arxiv.org/abs/2601.04963), [Repo](https://github.com/AntResearchNLP/AlignX-Family/blob/main/AlignXplorePlus/README.md)).     
   **Yuting Liu**, Jian Guan, Jia-Nan Li, Wei Wu, Jiang-Ming Yang, Jianzhe Zhao, Guibing Guo
